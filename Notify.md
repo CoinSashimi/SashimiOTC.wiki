@@ -1,4 +1,4 @@
-### 该接口需要接入方 实现, 作用是用于接收 异步订单通知
+### 1，该接口需要接入方实现, 作用是用于接收 异步订单状态更新通知
 
 <table>
 <thead>
@@ -112,7 +112,7 @@
 </tbody>
 </table>
 
-### 通知方法为POST
+### 2，通知方法为POST
 <pre><code>
 js: $.post({
     url: url,                     // 接入方申请接入时提供的url, 或者下单时的payNotifyUrl参数, 优先使用payNotifyUrl参数
@@ -139,7 +139,7 @@ js: $.post({
 }
 </code></pre>
 
-### 返回结果 示例
+### 3，返回结果 示例
 <pre><code>
 成功
 {
