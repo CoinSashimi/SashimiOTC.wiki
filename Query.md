@@ -13,7 +13,7 @@
 </thead>
 <tbody>
 <tr>
-<td>tradeNo</td>
+<td>customerOrderNo</td>
 <td>String</td>
 <td>no_1547108859849</td>
 <td>接入方生成的订单号, 要确保唯一性</td>
@@ -29,15 +29,15 @@
 <td></td>
 </tr>
 <tr>
-<td>userId</td>
+<td>customerUserId</td>
 <td>String</td>
 <td>接入方用户id</td>
-<td>是</td>
 <td></td>
+<td>是</td>
 <td></td>
 </tr>
 <tr>
-<td>operSysType</td>
+<td>osType</td>
 <td>String</td>
 <td>用户操作系统类型</td>
 <td>安卓:Android, 苹果:ios</td>
