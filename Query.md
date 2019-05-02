@@ -1,4 +1,4 @@
-### 查询请求参数 GET /diamond/html/query
+### 查询请求参数 GET /api/query
 
 <table>
 <thead>
