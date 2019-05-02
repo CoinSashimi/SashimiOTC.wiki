@@ -1,11 +1,11 @@
 Welcome to the otc wiki!
 
-# OTC API
+# OTC API 
 
-## OTC 购买接口
+## [OTC 购买接口](https://github.com/CoinSashimi/SashimiOTC/wiki/Buy)
 
-## OTC 订单查询
+## [OTC 订单查询接口](https://github.com/CoinSashimi/SashimiOTC/wiki/Query)
 
-## OTC 异步通知接口
+## [OTC 异步通知接口](https://github.com/CoinSashimi/SashimiOTC/wiki/Notify)
 
-## OTC 签名 方法
+## [OTC 签名 方法](https://github.com/CoinSashimi/SashimiOTC/wiki/Signature)
