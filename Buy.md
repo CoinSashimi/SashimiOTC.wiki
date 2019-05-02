@@ -1,4 +1,4 @@
-### 请求参数 GET /api/buy
+### 请求参数 POST/api/buy
 <table>
 <thead>
 <tr>
@@ -6,7 +6,7 @@
 <th>参数类型</th>
 <th>示例值</th>
 <th>参数含义</th>
-<th>是否签名</th>
+<th width="100px">是否签名</th>
 </tr>
 </thead>
 <tbody>
@@ -39,7 +39,7 @@
 <td>100</td>
 <td>订单金额</td>
 <td>是</td>
-<td></td>
+
 </tr>
 <tr>
 <td>userId</td>
@@ -92,7 +92,7 @@
 <td>String</td>
 <td>c34b649d7de35b2e516efcf298ae063a</td>
 <td>签名值</td>
-<td>-</td>
+<td>-----</td>
 
 </tr>
 </tbody>
