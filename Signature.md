@@ -3,7 +3,7 @@
 所有需要验签的字段以ASCII值升序排列,从首位开始比较首位相等则比较下一位，依次类推
 
 签名串拼接示例：
-
+<pre><code>
 key为MD5密码 (secret：********************) 注:字段排序之后,最后加上key,进行签名;以下为示例值,具体签名字段,请看文档;
 
 accessToken=1546412388722&loginPass=ag9Ka+MiF+jTRof2PD1rtw==&mobile=UtYTuYpyk9IWYtUbdxdo+g==&verifyCode=123456&key=iaM43PnzzfY6Xdeo
@@ -49,3 +49,5 @@ public final static String MD5OTC(String s) {
       return null;
     }
   }
+
+</code></pre>
