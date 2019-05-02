@@ -54,7 +54,6 @@
 <td>用户操作系统类型</td>
 <td>安卓:Android, 苹果:ios</td>
 <td>是</td>
-<td></td>
 </tr>
 <tr>
 <td>timeStamp</td>
@@ -78,7 +77,7 @@
 <td><a href="http://example.com/notify" rel="nofollow">http://example.com/notify</a></td>
 <td>接入方的支付通知地址, 在url encode操作之前签名</td>
 <td>是</td>
-<td></td>
+
 </tr>
 <tr>
 <td>bcMerchantPublicKey</td>
