@@ -112,6 +112,42 @@
 </tbody>
 </table>
 
-### 查询请求示例
+### 通知方法为POST
+<pre><code>
+js: $.post({
+    url: url,                     // 接入方申请接入时提供的url, 或者下单时的payNotifyUrl参数, 优先使用payNotifyUrl参数
+    contentType: 'application/json; charset=UTF-8',
+    data: JSON.stringify(data)    // data如下
+})
 
-### 查询返回示例
+格式内容为JSON
+{
+    "tradeNo": "123123156",
+    "orderNo": "1d45ea41d54415",
+    "amount": "20",
+    "quantity": "2.51",
+    "offerOrderNo": "785841552",
+    "type": "sell",
+    "userId": 4d51a4d415ae41d5,
+    "status": "2",
+    "msg": ,
+    "operSysType": "ios",
+    "rate": "0.2",
+    "createTime": "",
+    "endTime": ""
+    "sign": "1sd5a151sd51a5d1a4d1a45wdqa"
+}
+</code></pre>
+
+### 返回结果 示例
+<pre><code>
+成功
+{
+    "status": "success"
+}
+
+异常
+{
+    "status": "fail"
+}
+</code></pre>
