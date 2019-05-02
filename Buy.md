@@ -24,7 +24,6 @@
 <td>tradingchain</td>
 <td>接入方申请的apiKey</td>
 <td>是</td>
-<td></td>
 </tr>
 <tr>
 <td>type</td>
@@ -47,7 +46,6 @@
 <td>String</td>
 <td>接入方用户id</td>
 <td>是</td>
-<td></td>
 
 </tr>
 <tr>
@@ -64,7 +62,7 @@
 <td>1551854095352</td>
 <td>13位时间戳</td>
 <td>是</td>
-<td></td>
+
 </tr>
 <tr>
 <td>platform</td>
