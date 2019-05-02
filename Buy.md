@@ -1,4 +1,4 @@
-### 请求参数 POST/api/buy
+### 1，请求参数 
 <table>
 <thead>
 <tr>
@@ -98,4 +98,5 @@
 </tbody>
 </table>
 
-### 请求示例
+### 2，请求方法是 POST/api/buy
+
