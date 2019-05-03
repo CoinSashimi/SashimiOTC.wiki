@@ -98,6 +98,6 @@
 </tbody>
 </table>
 
-### 2，请求方法是 POST/api/buy
+### 2，请求方法是 GET/api/buy
 示例如下：
 http://18.179.30.220:5000/api/buy?amount=0.01&apiKey=_3GfeyVF0SgzGLWVCh0Xvw==&customerOrderNo=no_1556826239153&customerUserId=us_1556826239153&merchantKey=01D9X10FVM4VFY463MTDYF1YYQ&notifyUrl=http://18.179.30.220:5000/api/notifyTest&osType=Android&platform=tradingchain_test&timestamp=1556826239153&type=buy&sign=4854b2969996555e0cb3feba8e3386eb
