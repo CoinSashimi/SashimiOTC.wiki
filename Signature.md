@@ -6,48 +6,69 @@
 <pre><code>
 key为MD5密码 (secret：********************) 注:字段排序之后,最后加上key,进行签名;以下为示例值,具体签名字段,请看文档;
 
-accessToken=1546412388722&loginPass=ag9Ka+MiF+jTRof2PD1rtw==&mobile=UtYTuYpyk9IWYtUbdxdo+g==&verifyCode=123456&key=iaM43PnzzfY6Xdeo
+const g_url  = " http://18.179.30.220:5000/api/"
+function sortedMap(myMap){
+  let keys = Object.keys(myMap);
+  keys.sort()
+  return keys
+}
 
-生成代签名串:
+function gettimestamp()  {
+  const timestamp = moment().valueOf();
+  return timestamp;
+}
 
- public static final String getOTCPreSignStr(Map data, String secret) {
-    Map<String, String> treeMap = new TreeMap<>(data);
-    StringBuilder sb = new StringBuilder();
-    treeMap.forEach((k, v) -> {
-      if (!"sign".equals(k) && null != v) {
-        sb.append("&" + k + "=" + v);
-      }
-    });
-    sb.append("&key=" + secret);
-    return sb.toString().substring(1);
-  }
+function buildBuyRequest()  {
+	let timestamp = gettimestamp();
+	let fieldsMap =  new Map();
+	fieldsMap["customerOrderNo"] = "no_" + timestamp;
+	fieldsMap["apiKey"] = g_apiKey;
+	fieldsMap["type"] = "buy";
+	fieldsMap["amount"] = "10";
+	fieldsMap["customerUserId"] = g_customerUserId;
+	fieldsMap["osType"] = "Android";
+	fieldsMap["timestamp"] = timestamp;
+	fieldsMap["platform"] = g_platform;
+	fieldsMap["notifyUrl"] = g_notifyUrl;
+	fieldsMap["merchantKey"] = g_merchantKey;
 
-签名:
+	return fieldsMap
+}
 
-public final static String MD5OTC(String s) {
-    char hexDigits[] = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
-    try {
-      byte[] btInput = s.getBytes("UTF-8");
-      // 获得MD5摘要算法的 MessageDigest 对象
-      MessageDigest mdInst = MessageDigest.getInstance("MD5");
-      // 使用指定的字节更新摘要
-      mdInst.update(btInput);
-      // 获得密文
-      byte[] md = mdInst.digest();
-      // 把密文转换成十六进制的字符串形式
-      int j = md.length;
-      char str[] = new char[j * 2];
-      int k = 0;
-      for (int i = 0; i < j; i++) {
-        byte byte0 = md[i];
-        str[k++] = hexDigits[byte0 >>> 4 & 0xf];
-        str[k++] = hexDigits[byte0 & 0xf];
-      }
-      return new String(str);
-    } catch (Exception e) {
-      e.printStackTrace();
-      return null;
-    }
-  }
+//sort
+function getSign(mapRequest)  {
+	let requestStr = ""
+	let keys = sortedMap(mapRequest)
+        keys.forEach((key,index) => {
+        if (index == 0) {
+			requestStr += key + "=" + mapRequest[key]
+		} else {
+			requestStr += "&" + key + "=" + mapRequest[key]
+		}
+  });
+  //console.log('getsign', requestStr, keys)
+	return requestStr
+}
 
+function getMD5(text )  {
+	text += "&key=" + g_secret
+	return crypto.createHash('md5').update(text).digest("hex")
+}
+
+async function testBuy() {
+	console.log("buyOrder Test ------------------ Begin")
+	let buy = buildBuyRequest()
+	let buyStr = getSign(buy)
+	let urlBuy = g_url + "buy?" + buyStr + "&sign=" + getMD5(buyStr)
+	console.log(urlBuy)
+	const res = await axios.get(urlBuy);
+
+	if (res.status == 200) {  
+	  	console.log('Get the result success',res.data);        
+	} else {
+		console.log('Get the result err',res.body);   
+	}
+
+	console.log("buyOrder Test ------------------ End")	
+}
 </code></pre>
