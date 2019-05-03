@@ -123,7 +123,7 @@ js: $.post({
 格式内容为JSON
 {
     "tradeNo": "123123156",
-    "orderNo": "1d45ea41d54415",
+    "customerOrderNo": "1d45ea41d54415",
     "amount": "20",
     "quantity": "2.51",
     "offerOrderNo": "785841552",
