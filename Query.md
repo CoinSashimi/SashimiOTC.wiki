@@ -67,3 +67,18 @@
 http://18.179.30.220:5000/api/query?apiKey=_3GfeyVF0SgzGLWVCh0Xvw==&customerOrderNo=no_1556839032744&customerUserId=123456&merchantKey=01D9X10FVM4VFY463MTDYF1YYQ&osType=Android&timestamp=1556839034721&sign=e67ce2a5e2c51148a0048c34c02181d1
 
 ### 3，查询返回示例
+<pre><code>
+JSON 结构
+{ customerOrderNo: 'no_1556902794559',
+  orderNo: '99110190504005955000017',
+  amount: '10.0200000',
+  quantity: '1.6399345',
+  traderOrderNo: '90005190425174412002413',
+  type: 'buy',
+  status: '0',
+  operSysType: 'Android',
+  rate: '6.1100000',
+  createTime: '1556902795028',
+  endTime: '1556902796216' 
+}
+</code></pre>
