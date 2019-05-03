@@ -37,30 +37,30 @@ function buildBuyRequest()  {
 
 //sort
 function getSign(mapRequest)  {
-	let requestStr = ""
-	let keys = sortedMap(mapRequest)
+	let requestStr = "";
+	let keys = sortedMap(mapRequest);
         keys.forEach((key,index) => {
         if (index == 0) {
-			requestStr += key + "=" + mapRequest[key]
-		} else {
-			requestStr += "&" + key + "=" + mapRequest[key]
-		}
+		requestStr += key + "=" + mapRequest[key];
+	} else {
+		requestStr += "&" + key + "=" + mapRequest[key];
+	}
   });
-  //console.log('getsign', requestStr, keys)
-	return requestStr
+
+  return requestStr;
 }
 
 function getMD5(text )  {
-	text += "&key=" + g_secret
-	return crypto.createHash('md5').update(text).digest("hex")
+	text += "&key=" + g_secret;
+	return crypto.createHash('md5').update(text).digest("hex");
 }
 
 async function testBuy() {
-	console.log("buyOrder Test ------------------ Begin")
-	let buy = buildBuyRequest()
-	let buyStr = getSign(buy)
-	let urlBuy = g_url + "buy?" + buyStr + "&sign=" + getMD5(buyStr)
-	console.log(urlBuy)
+	console.log("buyOrder Test ------------------ Begin");
+	let buy = buildBuyRequest();
+	let buyStr = getSign(buy);
+	let urlBuy = g_url + "buy?" + buyStr + "&sign=" + getMD5(buyStr);
+	console.log(urlBuy);
 	const res = await axios.get(urlBuy);
 
 	if (res.status == 200) {  
@@ -69,6 +69,6 @@ async function testBuy() {
 		console.log('Get the result err',res.body);   
 	}
 
-	console.log("buyOrder Test ------------------ End")	
+	console.log("buyOrder Test ------------------ End");
 }
 </code></pre>
