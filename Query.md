@@ -45,7 +45,7 @@
 <td></td>
 </tr>
 <tr>
-<td>timeStamp</td>
+<td>timestamp</td>
 <td>String</td>
 <td>1551854095352</td>
 <td>13位时间戳</td>
