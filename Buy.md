@@ -1,4 +1,4 @@
-### 1，请求参数 
+### 1，请求参数  GET /api/buy
 <table>
 <thead>
 <tr>
@@ -56,7 +56,7 @@
 <td>是</td>
 </tr>
 <tr>
-<td>timeStamp</td>
+<td>timestamp</td>
 <td>String</td>
 <td>1551854095352</td>
 <td>13位时间戳</td>
