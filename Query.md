@@ -68,7 +68,8 @@ http://18.179.30.220:5000/api/query?apiKey=_3GfeyVF0SgzGLWVCh0Xvw==&customerOrde
 
 ### 3，查询返回示例
 <pre><code>
-JSON 结构
+JSON 结构:
+
 { customerOrderNo: 'no_1556902794559',
   orderNo: '99110190504005955000017',
   amount: '10.0200000',
