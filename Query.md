@@ -64,5 +64,6 @@
 </table>
 
 ### 2，查询请求示例
+http://18.179.30.220:5000/api/query?apiKey=_3GfeyVF0SgzGLWVCh0Xvw==&customerOrderNo=no_1556839032744&customerUserId=123456&merchantKey=01D9X10FVM4VFY463MTDYF1YYQ&osType=Android&timestamp=1556839034721&sign=e67ce2a5e2c51148a0048c34c02181d1
 
 ### 3，查询返回示例
