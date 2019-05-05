@@ -49,13 +49,6 @@
 
 </tr>
 <tr>
-<td>osType</td>
-<td>String</td>
-<td>用户操作系统类型</td>
-<td>安卓:Android, 苹果:ios</td>
-<td>是</td>
-</tr>
-<tr>
 <td>timestamp</td>
 <td>String</td>
 <td>1551854095352</td>
@@ -63,14 +56,7 @@
 <td>是</td>
 
 </tr>
-<tr>
-<td>platform</td>
-<td>String</td>
-<td>xx</td>
-<td>接入方申请的platform</td>
-<td>是</td>
 
-</tr>
 <tr>
 <td>notifyUrl</td>
 <td>String</td>
